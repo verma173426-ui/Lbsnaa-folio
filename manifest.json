@@ -1,19 +1,10 @@
 {
-  "name": "LBSNAA Folio — UPSC Notes",
+  "name": "LBSNAA Folio — UPSC Endless Notebook",
   "short_name": "LBSNAA Folio",
-  "description": "An offline endless notebook for UPSC preparation.",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "./index.html",
   "display": "standalone",
+  "background_color": "#161e2e",
+  "theme_color": "#1e293b",
   "orientation": "any",
-  "background_color": "#f4f6f2",
-  "theme_color": "#17251f",
-  "icons": [
-    {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
-    }
-  ]
+  "description": "Endless handwritten notebook and study binder for UPSC aspirants on tablets."
 }
